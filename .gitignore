@@ -42,3 +42,24 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Google service account credentials
+assets/dialog_flow_auth.json
+assets/dialog_flow_key.json
